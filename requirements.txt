@@ -1,0 +1,6 @@
+# requirements.txt
+customtkinter
+Pillow
+numpy
+scipy
+cryptography
